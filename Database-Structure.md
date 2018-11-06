@@ -5,7 +5,7 @@
 ```js
     {
       _id: String,
-      fintID: String,
+      fontID: String,
       familyName: String,
       description: String,
       license: String,
