@@ -64,7 +64,7 @@
     fonts: [String],
     users: [String],
     expired: Boolean,
-    expireAt: DateTime,
+    willExpireAt: DateTime,
     createdAt: DateTime,
     modifiedAt: DateTime
   }
