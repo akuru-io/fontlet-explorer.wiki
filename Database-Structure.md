@@ -1,6 +1,6 @@
 # Database Structure
 
-## fonts:Schema
+## fonts: Schema
 
 ```js
     {
@@ -33,7 +33,7 @@
     }
 ```
 
-## users:Schema
+## users: Schema
 
 ```js
     {
@@ -44,20 +44,23 @@
       password: String,
       accessToken: String,
       fonts: [String],
-      subscriptionType: String,
-      subscriptionTokens: [String],
+      subscription: {
+        type: String,
+        token: String
+      },
       createdAt: DateTime,
       modifiedAt: DateTime,
       lastSeen: DateTime
     }
 ```
 
-## subscriptionTokens:Schema
+## subscriptions: Schema
 
 ```js
   {
     _id: String,
     token: String,
+    type: String,
     fonts: [String],
     users: [String],
     expired: Boolean,
