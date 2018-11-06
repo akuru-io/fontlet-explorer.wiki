@@ -8,10 +8,12 @@
       familyName: String,
       description: String,
       license: String,
-      designers: [{
+      designers: [
+        {
         name: String,
         gitHubUrl: String
-      }],
+        }
+      ],
       version: String,
       foundry: String,
       issueTrackerURL: String,
