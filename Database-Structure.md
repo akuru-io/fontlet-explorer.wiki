@@ -5,6 +5,7 @@
 ```js
     {
       _id: String,
+      fintID: String,
       familyName: String,
       description: String,
       license: String,
@@ -12,18 +13,18 @@
       designers: [
         {
           name: String,
-          gitHubUrl: String
+          gitHubURL: String
         }
       ],
       version: String,
       foundry: String,
       issueTrackerURL: String,
       srcURL: String,
-      coverImageUrl: String,
+      coverImageURL: String,
       fontStyles: [
         {
           styleName: String,
-          fontUrl: String
+          fontURL: String
         }
       ],
       tags: [String],
