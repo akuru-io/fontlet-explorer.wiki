@@ -10,8 +10,8 @@
       license: String,
       designers: [
         {
-        name: String,
-        gitHubUrl: String
+          name: String,
+          gitHubUrl: String
         }
       ],
       version: String,
